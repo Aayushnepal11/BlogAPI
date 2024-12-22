@@ -182,7 +182,3 @@ The API uses HTTP status codes to indicate success or failure:
 
 ---
 
-## License
-
-This project is licensed under the MIT License. See the LICENSE file for details.
-
