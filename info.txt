@@ -1,0 +1,2 @@
+API_LINK:
+https://app.getpostman.com/join-team?invite_code=6e12838cd14db63bdda05994b566eec2b7eec78b3844fbabaf85901ffd7ff3da
